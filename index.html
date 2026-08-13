@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal de Davi Gonçalves Lopes - Desenvolvedor Full Stack">
+    <title>Davi Gonçalves Lopes | Portfólio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- BARRA DE PROGRESSO DE SCROLL (Interação Extra 1) -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a href="#home" class="nav__logo">
+                <span class="nav__logo-mark">&lt;/&gt;</span>
+                <span class="nav__logo-text">Davi Lopes</span>
+            </a>
+
+            <ul class="nav__menu" id="navMenu" role="menubar">
+                <li role="none"><a href="#home" class="nav__link" role="menuitem">Início</a></li>
+                <li role="none"><a href="#sobre" class="nav__link" role="menuitem">Sobre</a></li>
+                <li role="none"><a href="#skills" class="nav__link" role="menuitem">Habilidades</a></li>
+                <li role="none"><a href="#projetos" class="nav__link" role="menuitem">Projetos</a></li>
+                <li role="none"><a href="#contato" class="nav__link" role="menuitem">Contato</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <!-- BOTÃO DE TEMA (Interação 3) -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">
+                    <svg class="theme-toggle__icon theme-toggle__icon--sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
+                    <svg class="theme-toggle__icon theme-toggle__icon--moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+
+                <!-- BOTÃO MENU MOBILE (Interação 1) -->
+                <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <p class="hero__greeting">👋 Olá, eu sou</p>
+                    <h1 class="hero__title">
+                        Davi Gonçalves <span class="hero__title-accent">Lopes</span>
+                    </h1>
+                    <!-- TYPEWRITER EFFECT (Interação Extra 2) -->
+                    <p class="hero__subtitle">
+                        <span id="typewriter"></span><span class="cursor" aria-hidden="true">|</span>
+                    </p>
+                    <p class="hero__description">
+                        Construo experiências digitais que unem design cuidadoso e código limpo.
+                        Apaixonado(a) por transformar ideias em interfaces que as pessoas amam usar.
+                    </p>
+                    <div class="hero__cta">
+                        <a href="#projetos" class="btn btn--primary">Ver Projetos</a>
+                        <a href="assets/cv.pdf" download class="btn btn--secondary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                            </svg>
+                            Baixar CV
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__avatar">
+                        <div class="hero__avatar-glow"></div>
+                        <img src="assets/foto_dg.png" alt="Foto de perfil de Davi Gonçalves Lopes" class="hero__avatar-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="section" id="sobre">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">01 — Sobre</span>
+                    <h2 class="section__title">Um pouco sobre mim</h2>
+                </div>
+                <div class="about reveal">
+                    <div class="about__text">
+                        <p>Sou estudante de Engenharia da Computação no Inteli com foco em desenvolvimento full stack e design de interfaces. Tive meu primeiro contato com programação no ensino médio em 2023, mas foi ao ingressar no Inteli que realmente mergulhei no universo do desenvolvimento, explorando formas de construir produtos digitais que sejam ao mesmo tempo funcionais, acessíveis e performáticos.</p>
+                        <p>Acredito que bom código nasce de bom design, e bom design nasce de empatia com o usuário. Por isso invisto tempo entendendo o problema antes de escrever a primeira linha, combinando minhas habilidades em backend, frontend e design para criar experiências completas.</p>
+                    </div>
+                    <div class="about__stats">
+                        <!-- CONTADORES ANIMADOS (Interação Extra 3) -->
+                        <div class="stat">
+                            <span class="stat__number" data-target="9">0</span>
+                            <span class="stat__label">Projetos concluídos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number" data-target="3">0</span>
+                            <span class="stat__label">Anos estudando</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number" data-target="6">0</span>
+                            <span class="stat__label">Tecnologias</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="section section--alt" id="skills">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">02 — Habilidades</span>
+                    <h2 class="section__title">Tecnologias que uso</h2>
+                </div>
+                <div class="skills reveal">
+                    <div class="skill-card">
+                        <div class="skill-card__icon">🎨</div>
+                        <h3 class="skill-card__title">Design</h3>
+                        <p class="skill-card__desc">Figma, Canva, prototipagem, design de interfaces e criação de identidades visuais.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-card__icon">💻</div>
+                        <h3 class="skill-card__title">Front-end</h3>
+                        <p class="skill-card__desc">HTML5 semântico, CSS moderno (Grid, Flexbox, variáveis) e JavaScript para criar interfaces responsivas.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-card__icon">⚙️</div>
+                        <h3 class="skill-card__title">Back-end</h3>
+                        <p class="skill-card__desc">Python, APIs, lógica de servidor e integração de sistemas back-end robustos.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-card__icon">🛠️</div>
+                        <h3 class="skill-card__title">Ferramentas</h3>
+                        <p class="skill-card__desc">Git, GitHub, VS Code, terminal e workflows colaborativos para desenvolvimento ágil.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section" id="projetos">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">03 — Portfólio</span>
+                    <h2 class="section__title">Projetos selecionados</h2>
+                </div>
+
+                <!-- FILTRO DE PROJETOS (Interação 2) -->
+                <div class="filters reveal" role="tablist" aria-label="Filtrar projetos">
+                    <button class="filter-btn filter-btn--active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+                    <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+                    <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
+                    <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
+                </div>
+
+                <div class="projects reveal">
+                    <article class="project-card" data-category="web">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                            <span>Web App</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Dashboard Analytics</h3>
+                            <p class="project-card__desc">Painel interativo de visualização de dados com gráficos em tempo real.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="design">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                            <span>Design System</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Design System Aurora</h3>
+                            <p class="project-card__desc">Sistema completo de componentes reutilizáveis com tokens de design.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">UI</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="mobile">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                            <span>Mobile App</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">App de Hábitos</h3>
+                            <p class="project-card__desc">Aplicativo para acompanhamento de hábitos diários com gamificação.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">UX</span>
+                                <span class="tag">Prototype</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                            <span>Landing Page</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Landing SaaS</h3>
+                            <p class="project-card__desc">Página de captura para produto SaaS com animações sutis e responsiva.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="design">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #30cfd0, #330867);">
+                            <span>Branding</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Identidade Visual Nova</h3>
+                            <p class="project-card__desc">Marca, paleta e diretrizes para startup do segmento educacional.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">Branding</span>
+                                <span class="tag">Logo</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div class="project-card__image" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+                            <span>E-commerce</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Loja Conceito</h3>
+                            <p class="project-card__desc">Protótipo de e-commerce focado em experiência de descoberta de produtos.</p>
+                            <div class="project-card__tags">
+                                <span class="tag">UI</span>
+                                <span class="tag">E-commerce</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="section section--alt" id="contato">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__tag">04 — Contato</span>
+                    <h2 class="section__title">Vamos trabalhar juntos?</h2>
+                </div>
+                <form class="contact-form reveal" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" id="nome" name="nome" class="form-input" required minlength="2">
+                        <span class="form-error" id="erroNome"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                        <span class="form-error" id="erroEmail"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" class="form-input form-input--textarea" rows="5" required minlength="10"></textarea>
+                        <span class="form-error" id="erroMensagem"></span>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">Enviar mensagem</button>
+                    <p class="form-success" id="sucesso" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <p class="footer__text">© 2026 Davi Gonçalves Lopes. Construído com HTML, CSS e JavaScript puros.</p>
+            <div class="footer__socials">
+                <a href="https://github.com/Davi-git7" class="footer__social" aria-label="GitHub" target="_blank" rel="noopener">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.64.71 1.03 1.61 1.03 2.71 0 3.84-2.34 4.68-4.57 4.93.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/dg-lopes/" class="footer__social" aria-label="LinkedIn" target="_blank" rel="noopener">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 1 1 8.3 6.5a1.78 1.78 0 0 1-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0 0 13 14.19a.66.66 0 0 0 0 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 0 1 2.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+                </a>
+                <a href="mailto:davi.lopes@sou.inteli.edu.br" class="footer__social" aria-label="E-mail">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO VOLTAR AO TOPO (Interação Extra) -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
